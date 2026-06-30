@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylee.css">
+    <title>Image Gallery</title>
+</head>
+<body>
+<h1>Gallery</h1>
+<div class="slider">
+    <div class="image">
+         <img id="img1" src="images/image1.jpg" class="block" height="400px">
+        <img id="img2" src="images/image2.jpg"  height="400px">
+        <img id="img3" src="images/image3.jpg" height="400px">
+        <img id="img4" src="images/image4.jpg" height="400px"> 
+    </div>
+    <div class="buttons">
+ <button id="previous"> previous</button>
+  <button id="stop">stop</button>
+   <button id="slide">slide</button>
+    <button id="next">next</button>
+    </div>
+
+    </div>
+    <div id="lightbox" class="lightbox">
+    <span id="close">&times;</span>
+    <img id="lightImage">
+</div>
+    <script src="main.js"></script>
+</body>
+
+</html>
